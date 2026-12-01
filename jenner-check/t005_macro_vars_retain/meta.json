@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_vars_retain",
+  "source_file": "creating_managing_var.sas",
+  "source_blob_sha": "9f88efd141ebb4a7e74c8201e30513739b729cb9",
+  "source_commit": "df53aaef896102f9a95a1473e057f6f37b0c7177",
+  "notes": "creating_managing_var.sas, macro-variable and RETAIN/DELETE sections; no data files needed (inline datalines / sashelp); script unmodified"
+}

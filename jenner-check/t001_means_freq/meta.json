@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_means_freq",
+  "source_file": "PROC_MEANS_FREQ.sas",
+  "source_blob_sha": "4121a5367a27fc04aa40f74234d883f5428267b6",
+  "source_commit": "df53aaef896102f9a95a1473e057f6f37b0c7177",
+  "notes": "PROC_MEANS_FREQ.sas, whole file; no data files needed (inline datalines / sashelp); script unmodified"
+}

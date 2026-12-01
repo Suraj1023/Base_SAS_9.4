@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01T03:54:35.541454Z",
+  "_captured_run_id": "r_5c34809f2d5c4ca29a48d2cab46822d6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TOP_PLAYERS has 68 observations and 24 variables.",
+    "NOTE: The data set WORK.STUDENT_INFO has 19 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

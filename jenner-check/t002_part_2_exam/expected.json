@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-01T03:54:35.514214Z",
+  "_captured_run_id": "r_8dd8a0da0fb14adb9962d862e0ec3fae",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.EXAM has 10 observations and 4 variables.",
+    "NOTE: The data set WORK.QUE1 has 5 observations and 6 variables.",
+    "NOTE: The data set WORK.TOP_RANKER has 5 observations and 6 variables.",
+    "NOTE: The data set WORK.MATHEXAM has 10 observations and 1 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

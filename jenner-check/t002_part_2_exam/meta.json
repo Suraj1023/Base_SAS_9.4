@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_part_2_exam",
+  "source_file": "part_2.sas",
+  "source_blob_sha": "1f50a0ac2b6fe93798b838965724d0ec8f00e72e",
+  "source_commit": "df53aaef896102f9a95a1473e057f6f37b0c7177",
+  "notes": "part_2.sas, whole file; no data files needed (inline datalines / sashelp); script unmodified"
+}

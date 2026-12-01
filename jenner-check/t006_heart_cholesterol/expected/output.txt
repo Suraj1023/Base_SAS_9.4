@@ -1,0 +1,95 @@
+                                                   The Jenner System               03:54 Tuesday, December 1, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.HIGHCHOL          Observations          41
+                          Member Type          DATA                   Variables             17
+                          Engine               PARQUET                Indexes               0
+                          Created              12/01/2026 03:54:20    Deleted Observations  0
+                          Last Modified        12/01/2026 03:54:20    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                             Engine/Host Dependent Information
+
+Filename           /tmp/work/r_772bf03284f84b63940ee51598b599f7/work/58be8aa4-4b25-4e43-a26c-e7ac31be7704/highchol.parquet
+Release Created    1.5.131
+Host Created       LINUX
+Inode Number       4433616
+Access Permission  rw-r--r--
+File Size (bytes)  12826
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                           #    Variable          Type    Len    Label
+
+                          12    AgeAtDeath        Num       8    Age at death
+                           5    AgeAtStart        Num       8    Age at study start
+                           3    AgeCHDdiag        Num       8    Age at CHD diagnosis
+                          15    BP_Status         Char      8    Blood pressure status
+                          13    Cholesterol       Num       8    Serum cholesterol
+                          14    Chol_Status       Char     10    Cholesterol status
+                           2    DeathCause        Char     25    Cause of death
+                           8    Diastolic         Num       8    Diastolic blood pressure
+                           6    Height            Num       8    Height (inches)
+                          10    MRW               Num       8    Metropolitan Relative Weight
+                           4    Sex               Char      8
+                          11    Smoking           Num       8    Cigarettes per day
+                          17    Smoking_Status    Char     15    Smoking status
+                           1    Status            Char      8    Vital status
+                           9    Systolic          Num       8    Systolic blood pressure
+                           7    Weight            Num       8    Weight (pounds)
+                          16    Weight_Status     Char     10    Weight status
+
+
+                                                   The Jenner System               03:54 Tuesday, December 1, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.LOWCHOL           Observations          8
+                          Member Type          DATA                   Variables             17
+                          Engine               PARQUET                Indexes               0
+                          Created              12/01/2026 03:54:20    Deleted Observations  0
+                          Last Modified        12/01/2026 03:54:20    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Filename           /tmp/work/r_772bf03284f84b63940ee51598b599f7/work/58be8aa4-4b25-4e43-a26c-e7ac31be7704/lowchol.parquet
+Release Created    1.5.131
+Host Created       LINUX
+Inode Number       4433615
+Access Permission  rw-r--r--
+File Size (bytes)  12103
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                           #    Variable          Type    Len    Label
+
+                          12    AgeAtDeath        Num       8    Age at death
+                           5    AgeAtStart        Num       8    Age at study start
+                           3    AgeCHDdiag        Num       8    Age at CHD diagnosis
+                          15    BP_Status         Char      8    Blood pressure status
+                          13    Cholesterol       Num       8    Serum cholesterol
+                          14    Chol_Status       Char      9    Cholesterol status
+                           2    DeathCause        Char      8    Cause of death
+                           8    Diastolic         Num       8    Diastolic blood pressure
+                           6    Height            Num       8    Height (inches)
+                          10    MRW               Num       8    Metropolitan Relative Weight
+                           4    Sex               Char      8
+                          11    Smoking           Num       8    Cigarettes per day
+                          17    Smoking_Status    Char     11    Smoking status
+                           1    Status            Char      8    Vital status
+                           9    Systolic          Num       8    Systolic blood pressure
+                           7    Weight            Num       8    Weight (pounds)
+                          16    Weight_Status     Char     10    Weight status
+

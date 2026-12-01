@@ -1,0 +1,56 @@
+                                                  proc print statement             03:54 Tuesday, December 1, 2026     1
+
+                                    Obs    Name      Sex    Age    Height    Weight
+
+                                      5    Ethan      M      15     68.0       130
+                                      7    George     M      14     65.5       115
+                                     11    Kevin      M      16     70.5       145
+                                     15    Oscar      M      15     67.2       128
+                                     19    Samuel     M      14     66.0       120
+
+
+                                                   The Jenner System               03:54 Tuesday, December 1, 2026     2
+                                                  roc report statement
+
+                                                G
+                                                e
+                                                n
+                                                d
+                                      Student   e     Age in  Height in  Weight in
+                                      Name      r      years     inches     pounds
+                                      Amir      M         13       61.2         95
+                                      Carlos    M         12       58.5         88
+                                      Ethan     M         15         68        130
+                                      George    M         14       65.5        115
+                                      Ivan      M         11       55.8         72
+                                      Kevin     M         16       70.5        145
+                                      Marco     M         12       59.3         85
+                                      Oscar     M         15       67.2        128
+                                      Quinn     M         13         63        100
+                                      Samuel    M         14         66        120
+
+                                                   The Jenner System               03:54 Tuesday, December 1, 2026     3
+
+                                                                             cum_
+                                      Obs    Sex    condition    height_    height
+
+                                       1      F      strong         50       113.8
+                                       2      F      weak           50       103.0
+                                       3      F      strong         50       110.5
+                                       4      F      weak           50       107.0
+                                       5      F      strong         50       114.0
+                                       6      F      strong         50       112.0
+                                       7      F      strong         50       111.8
+                                       8      F      weak           50       105.5
+                                       9      F      weak           50       102.5
+
+
+                                                   The Jenner System               03:54 Tuesday, December 1, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                           condition    Frequency    Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           strong               5     55.56            5        55.56
+                           weak                 4     44.44            9       100.00

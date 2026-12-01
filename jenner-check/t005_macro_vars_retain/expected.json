@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-01T03:54:35.554298Z",
+  "_captured_run_id": "r_9e0daa29e4714aa78876cac5b3242841",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.RETAIN_DELETE has 9 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

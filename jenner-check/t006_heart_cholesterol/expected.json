@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-01T03:54:35.566239Z",
+  "_captured_run_id": "r_772bf03284f84b63940ee51598b599f7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.LOWCHOL has 8 observations and 17 variables.",
+    "NOTE: The data set WORK.HIGHCHOL has 41 observations and 17 variables.",
+    "NOTE: The data set WORK.MISSCHOL has 0 observations and 17 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01T03:54:35.494575Z",
+  "_captured_run_id": "r_b48602b2da6a4671b5ef85130f689cea",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.FISH has 100 observations and 7 variables.",
+    "NOTE: The data set WORK.FREQ has 50 observations and 17 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

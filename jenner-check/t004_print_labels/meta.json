@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_print_labels",
+  "source_file": "PROC_PRINT.sas",
+  "source_blob_sha": "db6e786b155a71e5e7f9c4d03b352aa8200e654f",
+  "source_commit": "df53aaef896102f9a95a1473e057f6f37b0c7177",
+  "notes": "PROC_PRINT.sas, baseball sort/print and label sections (GAS and RETAIL steps omitted); no data files needed (inline datalines / sashelp); script unmodified"
+}

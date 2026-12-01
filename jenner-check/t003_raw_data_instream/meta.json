@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_raw_data_instream",
+  "source_file": "raw_Data.sas",
+  "source_blob_sha": "21ea31171095ab67c7548909a1aae32c5adb3898",
+  "source_commit": "df53aaef896102f9a95a1473e057f6f37b0c7177",
+  "notes": "raw_Data.sas, instream data sections (first 61 lines); no data files needed (inline datalines / sashelp); script unmodified"
+}
